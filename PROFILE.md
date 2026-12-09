@@ -1,1 +1,1 @@
-Welcome to my GitHub profile!
+Welcome to my GitHub profile! I completed the Introduction to GitHub course.
